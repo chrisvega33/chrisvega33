@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy [Tu Nombre] 👋
+# ¡Hola! Soy Chris vega
 
 ### Estudiante de Ingeniería en Sistemas Computacionales | Desarrollador en formación
 
@@ -23,7 +23,6 @@
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -32,15 +31,6 @@
 
 ---
 
-### 📂 Proyectos Destacados
-
-| Proyecto | Descripción | Tecnologías |
-| :--- | :--- | :--- |
-| **[Nombre del Proyecto 1](https://github.com/tu-usuario/repo1)** | Breve explicación de qué hace el programa. | `C++` |
-| **[Nombre del Proyecto 2](https://github.com/tu-usuario/repo2)** | Breve explicación de qué hace el programa. | `C#` `SQL` |
-| **[Nombre del Proyecto 3](https://github.com/tu-usuario/repo3)** | Breve explicación de qué hace el programa. | `HTML` `CSS` |
-
----
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=chrisvega33&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
